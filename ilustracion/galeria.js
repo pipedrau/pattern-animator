@@ -42,7 +42,8 @@
 
   works.forEach((work,index) => {
     work.setAttribute('aria-haspopup','dialog');
-    work.setAttribute('aria-label','Ampliar imagen. ' + work.querySelector('img').alt);
+    const label = document.documentElement.lang === 'en' ? 'Enlarge image. ' : 'Ampliar imagen. ';
+    work.setAttribute('aria-label',label + work.querySelector('img').alt);
     work.addEventListener('click',event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();

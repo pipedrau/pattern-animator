@@ -73,7 +73,7 @@ footer a:last-child { color:var(--blue); }
   :root { --bar:66px; }
   .case-bar .navbar { grid-template-columns:auto minmax(0,1fr) auto; gap:18px; }
   .case-bar .brand span { display:none; }
-  .case-bar .brand img { width:38px; }
+  .case-bar .brand img { width:32px; }
   .case-bar .contact-link { padding:7px 11px; gap:7px; }
   .mobile-jump { justify-self:start; }
   .case { padding-block:39px; gap:24px; }
@@ -101,4 +101,10 @@ footer a:last-child { color:var(--blue); }
   .thumbs { gap:5px; }
   .paging { gap:4px; }
   .case-info .small span::after { width:1.3em; }
+}
+@media (max-width:430px) {
+  .case-bar .navbar { gap:10px; }
+  .case-bar .contact-link { font-size:0; width:36px; height:36px; padding:0; justify-content:center; gap:0; }
+  .case-bar .contact-link svg { width:18px; height:18px; }
+  .mobile-jump select { font-size:15px; }
 }

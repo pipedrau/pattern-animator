@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/idioma.js"></script>
   <meta name="theme-color" content="#f8f9fa">
   <title>Felipe Ruiz — Diseño de producto, IA e ilustración</title>
   <meta name="description" content="Portafolio de Felipe Ruiz (Pipedrau), diseñador de producto, ilustrador y AI Engineer en Medellín. Explora proyectos de UX/UI, apps creativas e ilustraciones.">
@@ -25,6 +26,9 @@
   <meta name="twitter:image" content="https://pipedrau.com/social/felipe-ruiz-v1.jpg">
   <meta name="twitter:image:alt" content="Felipe Ruiz junto a su retrato azul en semitono y la firma pipedrau.">
   <link rel="canonical" href="https://pipedrau.com/">
+  <link rel="alternate" hreflang="es" href="https://pipedrau.com/">
+  <link rel="alternate" hreflang="en" href="https://pipedrau.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://pipedrau.com/">
   <meta name="google-site-verification" content="wt2AN6SXdqPZzDk-d9yYoHM668RoBNCKmYwGFZx3aE4" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
@@ -43,7 +47,7 @@
           "Felipe Ruiz",
           "pipedrau.com"
         ],
-        "inLanguage": "es-CO",
+        "inLanguage": ["es-CO", "en"],
         "publisher": {
           "@id": "https://pipedrau.com/#felipe-ruiz"
         }
@@ -89,11 +93,11 @@
   </script>
   <link rel="preload" href="/fuentes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fuentes/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="fuentes.css">
-  <link rel="stylesheet" href="/estilo.css?v=5">
-  <script defer src="/menu.js"></script>
-  <script defer src="retrato.js"></script>
-  <script defer src="portafolio.js"></script>
+  <link rel="stylesheet" href="/fuentes.css">
+  <link rel="stylesheet" href="/estilo.css?v=6">
+  <script defer src="/menu.js?v=2"></script>
+  <script defer src="/retrato.js?v=2"></script>
+  <script defer src="/portafolio.js?v=2"></script>
 </head>
 <body id="inicio">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -105,7 +109,7 @@
   <a href="#principal" class="skip">Saltar al contenido</a>
   <header class="top">
     <div class="frame navbar">
-      <a href="#inicio" class="brand" aria-label="Pipedrau, inicio"><img src="arte/orbita.svg" alt="" width="52" height="35">pipedrau</a>
+      <a href="#inicio" class="brand" aria-label="Pipedrau, inicio"><img src="/favicon.svg" alt="" width="36" height="36">pipedrau</a>
       <nav aria-label="Principal" id="nav">
         <a href="/proyectos.html">Proyectos</a>
         <a href="/ilustracion/">Ilustración</a>
@@ -113,7 +117,10 @@
         <a href="#sobre-mi">Sobre mí</a>
         <a href="/apps/">Apps</a>
       </nav>
-      <a href="#contacto" class="contact-link">Contacto <svg class="icon"><use href="#diagonal"/></svg></a>
+      <div class="nav-tools">
+        <a class="lang-toggle" href="/en/?lang=en" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+        <a href="#contacto" class="contact-link">Contacto <svg class="icon"><use href="#diagonal"/></svg></a>
+      </div>
       <button id="menu" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
@@ -125,11 +132,11 @@
         <p class="statement">Diseño y desarrollo productos con IA.<br> Hoy soy AI Engineer en <a href="#interplay">Interplay</a>.</p>
         <div class="actions">
           <a class="primary" href="/proyectos.html">Ver proyectos <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <button class="copy" data-copy><svg class="icon"><use href="#copy"/></svg><span>Copiar correo</span></button>
+          <a class="copy cv-link" href="/cv/felipe-ruiz-es.pdf" target="_blank" rel="noopener" type="application/pdf" aria-label="Ver CV en español (PDF, nueva pestaña)">Ver CV <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
         </div>
       </div>
       <figure class="portrait">
-        <img src="arte/felipe.png" id="original" width="408" height="578" alt="Felipe Ruiz" fetchpriority="high">
+        <img src="/arte/felipe.png" id="original" width="408" height="578" alt="Felipe Ruiz" fetchpriority="high">
         <canvas id="portrait" width="1602" height="1293" role="img" aria-label="Retrato de Felipe Ruiz en semitono azul" hidden></canvas>
         <div class="modes" role="group" aria-label="Estilo del retrato" hidden>
           <button aria-label="Semitono" title="Semitono" aria-pressed="true"><svg viewBox="0 0 20 20" fill="currentColor">
@@ -151,31 +158,31 @@
       </div>
       <div id="works">
         <a id="asimov" class="project" href="/proyectos.html#asimov">
-          <div class="cover"><img src="arte/asimov.webp" width="1500" height="790" alt=""></div>
+          <div class="cover"><img src="/arte/asimov.webp" width="1500" height="790" alt=""></div>
           <div class="project-name"><h3>Asimov Studio</h3>
             <p>Creación audiovisual <span>Proyecto propio</span></p></div>
           <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
         </a>
         <a id="levis" class="project" href="/proyectos.html#levis">
-          <div class="cover"><img src="arte/levis.jpg" width="910" height="846" alt=""><video muted playsinline loop preload="none" aria-hidden="true" src="/proyectos/levis/portada.mp4"></video></div>
+          <div class="cover"><img src="/arte/levis.jpg" width="910" height="846" alt=""><video muted playsinline loop preload="none" aria-hidden="true" src="/proyectos/levis/portada.mp4"></video></div>
           <div class="project-name"><h3>Levi’s Fit Finder</h3>
             <p>Experiencia en tienda <span>Diseño y desarrollo</span></p></div>
           <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
         </a>
         <a id="iso" class="project" href="/proyectos.html#iso">
-          <div class="cover"><img loading="lazy" src="arte/iso.webp" width="1500" height="762" alt=""><video muted playsinline loop preload="none" aria-hidden="true" src="/proyectos/isocero/portada.mp4"></video></div>
+          <div class="cover"><img loading="lazy" src="/arte/iso.webp" width="1500" height="762" alt=""><video muted playsinline loop preload="none" aria-hidden="true" src="/proyectos/isocero/portada.mp4"></video></div>
           <div class="project-name"><h3>ISO CERO</h3>
             <p>Espacio cultural <span>Diseño y desarrollo web</span></p></div>
           <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
         </a>
         <a id="pattern" class="project" href="/proyectos.html#pattern">
-          <div class="cover"><img loading="lazy" src="arte/pattern.webp" width="1478" height="906" alt=""></div>
+          <div class="cover"><img loading="lazy" src="/arte/pattern.webp" width="1478" height="906" alt=""></div>
           <div class="project-name"><h3>Pattern Animator</h3>
             <p>Animación generativa <span>Proyecto propio</span></p></div>
           <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
         </a>
         <a id="joinn" class="project" href="/proyectos.html#joinn">
-          <div class="cover"><img loading="lazy" src="arte/joinn.webp" width="516" height="458" alt=""></div>
+          <div class="cover"><img loading="lazy" src="/arte/joinn.webp" width="516" height="458" alt=""></div>
           <div class="project-name"><h3>Joinn.io</h3>
             <p>Diseño web <span>Desarrollo y animación SVG</span></p></div>
           <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>

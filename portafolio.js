@@ -1,5 +1,6 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
+const english = document.documentElement.lang === 'en';
 
 const bogota = new Intl.DateTimeFormat('es-CO', {
   timeZone:'America/Bogota', hour:'2-digit', minute:'2-digit', hourCycle:'h23'
@@ -7,7 +8,7 @@ const bogota = new Intl.DateTimeFormat('es-CO', {
 function updateTime() {
   const clock = $('#hora');
   clock.textContent = clock.dateTime = bogota.format(new Date());
-  clock.setAttribute('aria-label', 'Hora de Medellín, ' + clock.textContent);
+  clock.setAttribute('aria-label', (english ? 'Medellín time, ' : 'Hora de Medellín, ') + clock.textContent);
 }
 updateTime();
 setInterval(updateTime, 15000);
@@ -15,15 +16,16 @@ setInterval(updateTime, 15000);
 all('[data-copy]').forEach(button => {
   let timer;
   const label = button.querySelector('span');
+  const initialLabel = label.textContent;
   button.addEventListener('click', async () => {
     const address = $('#email').textContent;
     try {
       await navigator.clipboard.writeText(address);
-      label.textContent = '¡Copiado!';
-      $('#feedback').textContent = 'Se copió ' + address;
+      label.textContent = english ? 'Copied!' : '¡Copiado!';
+      $('#feedback').textContent = (english ? 'Copied ' : 'Se copió ') + address;
       clearTimeout(timer);
       timer = setTimeout(() => {
-        label.textContent = 'Copiar correo';
+        label.textContent = initialLabel;
         $('#feedback').textContent = '';
       }, 2300);
     } catch {
@@ -32,7 +34,7 @@ all('[data-copy]').forEach(button => {
       window.getSelection().removeAllRanges();
       window.getSelection().addRange(range);
       $('#email').focus();
-      $('#feedback').textContent = 'Copia el correo seleccionado.';
+      $('#feedback').textContent = english ? 'Copy the selected email address.' : 'Copia el correo seleccionado.';
     }
   });
 });

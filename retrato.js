@@ -9,7 +9,9 @@
   const width = 534, height = 431, scale = canvas.width / width;
   const ink = [26, 54, 255];
   const clamp = value => Math.max(0, Math.min(value, 1));
-  const colors = ['semitono azul', 'caracteres', 'blanco y negro'];
+  const colors = document.documentElement.lang === 'en'
+    ? ['Blue halftone portrait of Felipe Ruiz', 'Portrait of Felipe Ruiz in text characters', 'Black and white portrait of Felipe Ruiz']
+    : ['semitono azul', 'caracteres', 'blanco y negro'].map(style => 'Retrato de Felipe Ruiz en '+style);
 
   // Contorno en coordenadas de la foto 408 × 578. El pelo conserva sus luces.
   const contour = new Path2D(`M44 99 Q92 38 189 48 Q315 49 317 143
@@ -112,7 +114,7 @@
     ctx.scale(scale,scale);
     [print,characters,photograph][mode]();
     ctx.restore();
-    canvas.setAttribute('aria-label','Retrato de Felipe Ruiz en '+colors[mode]);
+    canvas.setAttribute('aria-label',colors[mode]);
     buttons.forEach((button, i) => button.setAttribute('aria-pressed', i === mode));
   }
   async function start() {

@@ -104,7 +104,8 @@ function gallery(figure) {
     const isVideo = item instanceof HTMLVideoElement;
     if (isVideo) thumb.className = 'clip';
     else item.addEventListener('click', enlarge);
-    thumb.setAttribute('aria-label', (isVideo ? 'Video, ' : 'Captura, ') + names[i]);
+    const label = document.documentElement.lang === 'en' ? 'Screenshot, ' : 'Captura, ';
+    thumb.setAttribute('aria-label', (isVideo ? 'Video, ' : label) + names[i]);
     thumb.title = names[i];
     const poster = new Image();
     poster.loading = 'lazy';

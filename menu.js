@@ -1,7 +1,8 @@
 const menu = document.querySelector('#menu');
+const menuLabels = document.documentElement.lang === 'en' ? ['Open menu','Close menu'] : ['Abrir menú','Cerrar menú'];
 function setMenu(open) {
   menu.setAttribute('aria-expanded', open);
-  menu.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  menu.setAttribute('aria-label', menuLabels[Number(open)]);
 }
 menu.addEventListener('click', event => {
   const open = menu.getAttribute('aria-expanded') !== 'true';

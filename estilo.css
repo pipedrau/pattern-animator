@@ -34,7 +34,10 @@ img,canvas,video,svg { display:block; }
 .top { position:relative; z-index:2; }
 .navbar { height:clamp(78px,6.5vw,102px); display:grid; grid-template-columns:1fr auto 1fr; align-items:center; border-bottom:1px solid var(--rule); }
 .brand { display:inline-flex; align-items:center; gap:.38em; justify-self:start; font-family:var(--display); font-weight:710; font-size:clamp(24px,2.04vw,34px); line-height:1; letter-spacing:-.032em; }
-.brand img { width:1.67em; height:auto; }
+.navbar .brand { gap:.3em; }
+.navbar .brand img { width:1.17em; height:auto; aspect-ratio:1; border-radius:50%; }
+.nav-tools { display:flex; align-items:center; gap:clamp(10px,1.1vw,22px); justify-self:end; }
+.lang-toggle { display:grid; place-items:center; min-width:40px; min-height:44px; font-size:clamp(14px,1vw,16px); font-weight:720; letter-spacing:.03em; }
 nav { display:flex; align-items:center; gap:clamp(22px,3.2vw,58px); }
 nav a,.contact-link { font-size:clamp(15px,1.13vw,18px); font-weight:590; letter-spacing:-.025em; }
 nav a { padding:12px 0; }
@@ -62,6 +65,9 @@ h1 span { color:var(--blue); }
 .primary .icon { width:1.35em; height:1.35em; }
 .copy { gap:.55em; }
 .copy svg { stroke-width:1.55; }
+.intro .actions { gap:clamp(12px,1.2vw,22px); }
+.cv-link { border:1px solid #797b81; padding:.78em 1.25em; border-radius:60px; gap:.8em; }
+.cv-link:hover { border-color:currentColor; }
 .portrait { position:absolute; right:0; bottom:0; width:49%; max-height:100%; aspect-ratio:534/431; }
 .portrait img { object-fit:cover; height:95%; width:auto; position:absolute; bottom:0; left:20%; }
 #portrait { width:100%; height:100%; }
@@ -264,6 +270,7 @@ footer { display:flex; align-items:center; justify-content:space-between; paddin
   footer { font-size:.95rem; }
 }
 @media (max-width:540px) {
+  .nav-tools { gap:5px; }
   .project p span { display:block; }
   .project p span::before { content:none; }
   .work-header em { display:block; }
@@ -271,7 +278,6 @@ footer { display:flex; align-items:center; justify-content:space-between; paddin
   .work-header sup { display:none; }
   .brand { font-size:22px; }
   .navbar { height:68px; gap:12px; }
-  .brand img { width:1.5em; }
   .contact-link { font-size:15px; padding:6px 13px; }
   .place { font-size:.71rem; }
   .links,.links .copy { font-size:15px; }
@@ -280,6 +286,10 @@ footer { display:flex; align-items:center; justify-content:space-between; paddin
   .timeline li span { order:-1; }
 }
 @media (max-width:370px) {
+  .top .contact-link svg { display:none; }
+  .lang-toggle { min-width:34px; }
+  .intro .actions { gap:10px; }
+  .cv-link { padding-inline:1em; }
   .primary,.copy { font-size:15px; }
   .actions { gap:15px; }
   .brand { font-size:20px; }

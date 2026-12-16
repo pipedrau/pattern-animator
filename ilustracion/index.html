@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/idioma.js"></script>
   <meta name="theme-color" content="#f8f9fa">
   <title>Ilustración de Felipe Ruiz — Galería de Pipedrau</title>
   <meta name="description" content="Retratos, personajes y patrones de Felipe Ruiz (Pipedrau). Recorre las ilustraciones de 2022 a 2026 y abre cada publicación original en Instagram.">
@@ -25,6 +26,9 @@
   <meta name="twitter:image" content="https://pipedrau.com/marca/cuaderno.jpg">
   <meta name="twitter:image:alt" content="Peces azules nadando entre ondas dibujadas por Felipe Ruiz.">
   <link rel="canonical" href="https://pipedrau.com/ilustracion/">
+  <link rel="alternate" hreflang="es" href="https://pipedrau.com/ilustracion/">
+  <link rel="alternate" hreflang="en" href="https://pipedrau.com/en/ilustracion/">
+  <link rel="alternate" hreflang="x-default" href="https://pipedrau.com/ilustracion/">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
   <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
@@ -52,10 +56,10 @@
   <link rel="preload" href="/fuentes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fuentes/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fuentes.css">
-  <link rel="stylesheet" href="/estilo.css?v=3">
-  <link rel="stylesheet" href="galeria.css">
-  <script defer src="/menu.js"></script>
-  <script defer src="galeria.js?v=2"></script>
+  <link rel="stylesheet" href="/estilo.css?v=6">
+  <link rel="stylesheet" href="/ilustracion/galeria.css">
+  <script defer src="/menu.js?v=2"></script>
+  <script defer src="/ilustracion/galeria.js?v=3"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -67,7 +71,7 @@
   <a href="#principal" class="skip">Saltar al contenido</a>
   <header class="top">
     <div class="frame navbar">
-      <a href="/" class="brand" aria-label="Pipedrau, inicio"><img src="/arte/orbita.svg" alt="" width="52" height="35">pipedrau</a>
+      <a href="/" class="brand" aria-label="Pipedrau, inicio"><img src="/favicon.svg" alt="" width="36" height="36">pipedrau</a>
       <nav aria-label="Principal" id="nav">
         <a href="/proyectos.html">Proyectos</a>
         <a href="/ilustracion/" aria-current="page">Ilustración</a>
@@ -75,7 +79,10 @@
         <a href="/#sobre-mi">Sobre mí</a>
         <a href="/apps/">Apps</a>
       </nav>
-      <a href="/#contacto" class="contact-link">Contacto <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <div class="nav-tools">
+        <a class="lang-toggle" href="/en/ilustracion/?lang=en" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+        <a href="/#contacto" class="contact-link">Contacto <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
       <button id="menu" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
@@ -92,8 +99,8 @@
     <div class="gallery">
       <div class="series">
         <figure>
-          <a class="art" id="peces" href="obras/peces.jpg">
-            <img src="obras/peces.jpg" alt="Peces azules y burbujas bajo las ondas de un estanque" width="480" height="640">
+          <a class="art" id="peces" href="/ilustracion/obras/peces.jpg">
+            <img src="/ilustracion/obras/peces.jpg" alt="Peces azules y burbujas bajo las ondas de un estanque" width="480" height="640">
           </a>
           <figcaption>
             <time datetime="2026-11-05">5 nov 2026</time>
@@ -101,8 +108,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="ondas" href="obras/ondas.jpg">
-            <img src="obras/ondas.jpg" alt="Mujer vestida de negro vista desde arriba, rodeada de líneas rojas y azules" width="480" height="640">
+          <a class="art" id="ondas" href="/ilustracion/obras/ondas.jpg">
+            <img src="/ilustracion/obras/ondas.jpg" alt="Mujer vestida de negro vista desde arriba, rodeada de líneas rojas y azules" width="480" height="640">
           </a>
           <figcaption>
             <time datetime="2025-12-09">9 dic 2025</time>
@@ -110,8 +117,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="rojo" href="obras/rojo.jpg">
-            <img src="obras/rojo.jpg" alt="Rostro de pelo negro entre espinas de pescado sobre un fondo rojo" width="512" height="640">
+          <a class="art" id="rojo" href="/ilustracion/obras/rojo.jpg">
+            <img src="/ilustracion/obras/rojo.jpg" alt="Rostro de pelo negro entre espinas de pescado sobre un fondo rojo" width="512" height="640">
           </a>
           <figcaption>
             <time datetime="2025-10-10">10 oct 2025</time>
@@ -121,8 +128,8 @@
       </div>
       <div class="series">
         <figure>
-          <a class="art" id="tenis" href="obras/tenis.jpg">
-            <img src="obras/tenis.jpg" alt="Tenis amarillos colgados de un cable frente a edificios azules" width="483" height="640" loading="lazy">
+          <a class="art" id="tenis" href="/ilustracion/obras/tenis.jpg">
+            <img src="/ilustracion/obras/tenis.jpg" alt="Tenis amarillos colgados de un cable frente a edificios azules" width="483" height="640" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2025-10-09">9 oct 2025</time>
@@ -130,8 +137,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="flor" href="obras/flor.jpg">
-            <img src="obras/flor.jpg" alt="Flor de pétalos alargados y centro rojo sobre fondo oscuro" width="494" height="618" loading="lazy">
+          <a class="art" id="flor" href="/ilustracion/obras/flor.jpg">
+            <img src="/ilustracion/obras/flor.jpg" alt="Flor de pétalos alargados y centro rojo sobre fondo oscuro" width="494" height="618" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2025-07-22">22 jul 2025</time>
@@ -139,8 +146,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="trazos" href="obras/trazos.jpg">
-            <img src="obras/trazos.jpg" alt="Líneas negras que se cruzan y giran en curvas amarillas" width="639" height="640" loading="lazy">
+          <a class="art" id="trazos" href="/ilustracion/obras/trazos.jpg">
+            <img src="/ilustracion/obras/trazos.jpg" alt="Líneas negras que se cruzan y giran en curvas amarillas" width="639" height="640" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2025-02-18">18 feb 2025</time>
@@ -150,8 +157,8 @@
       </div>
       <div class="series">
         <figure>
-          <a class="art" id="bosque" href="obras/bosque.jpg">
-            <img src="obras/bosque.jpg" alt="Una joven con gorra y una cabra negra en un claro del bosque" width="720" height="900" loading="lazy">
+          <a class="art" id="bosque" href="/ilustracion/obras/bosque.jpg">
+            <img src="/ilustracion/obras/bosque.jpg" alt="Una joven con gorra y una cabra negra en un claro del bosque" width="720" height="900" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2025-01-05">5 ene 2025</time>
@@ -159,8 +166,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="columpio" href="obras/columpio.jpg">
-            <img src="obras/columpio.jpg" alt="Persona vestida de cuadros azules en un columpio de cadenas turquesa" width="720" height="900" loading="lazy">
+          <a class="art" id="columpio" href="/ilustracion/obras/columpio.jpg">
+            <img src="/ilustracion/obras/columpio.jpg" alt="Persona vestida de cuadros azules en un columpio de cadenas turquesa" width="720" height="900" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2024-12-30">30 dic 2024</time>
@@ -168,8 +175,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="reflejo" href="obras/reflejo.jpg">
-            <img src="obras/reflejo.jpg" alt="Dos peces de contornos blancos sobre un paisaje azul y naranja" width="720" height="900" loading="lazy">
+          <a class="art" id="reflejo" href="/ilustracion/obras/reflejo.jpg">
+            <img src="/ilustracion/obras/reflejo.jpg" alt="Dos peces de contornos blancos sobre un paisaje azul y naranja" width="720" height="900" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2024-03-11">11 mar 2024</time>
@@ -179,8 +186,8 @@
       </div>
       <div class="series">
         <figure>
-          <a class="art" id="prado" href="obras/prado.jpg">
-            <img src="obras/prado.jpg" alt="Una mano sostiene un diente de león frente a un prado y una fila de pinos rojos" width="720" height="720" loading="lazy">
+          <a class="art" id="prado" href="/ilustracion/obras/prado.jpg">
+            <img src="/ilustracion/obras/prado.jpg" alt="Una mano sostiene un diente de león frente a un prado y una fila de pinos rojos" width="720" height="720" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2023-05-08">8 may 2023</time>
@@ -188,8 +195,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="patines" href="obras/patines.jpg">
-            <img src="obras/patines.jpg" alt="Una figura de vestido rosa sentada en el borde de un tejado azul" width="720" height="900" loading="lazy">
+          <a class="art" id="patines" href="/ilustracion/obras/patines.jpg">
+            <img src="/ilustracion/obras/patines.jpg" alt="Una figura de vestido rosa sentada en el borde de un tejado azul" width="720" height="900" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2023-05-06">6 may 2023</time>
@@ -197,8 +204,8 @@
           </figcaption>
         </figure>
         <figure>
-          <a class="art" id="gato" href="obras/gato.jpg">
-            <img src="obras/gato.jpg" alt="Una mujer de pelo azul y un gato blanco y negro llevan gafas amarillas" width="720" height="720" loading="lazy">
+          <a class="art" id="gato" href="/ilustracion/obras/gato.jpg">
+            <img src="/ilustracion/obras/gato.jpg" alt="Una mujer de pelo azul y un gato blanco y negro llevan gafas amarillas" width="720" height="720" loading="lazy">
           </a>
           <figcaption>
             <time datetime="2022-08-22">22 ago 2022</time>
