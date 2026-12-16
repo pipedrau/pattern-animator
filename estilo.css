@@ -165,6 +165,31 @@ details p:last-child { margin-bottom:1.7em; }
   .app-link .primary { align-self:start; }
 }
 
+/* Ilustración */
+.art-selection { display:grid; grid-template-columns:auto minmax(0,1fr); gap:clamp(20px,1.9vw,32px) clamp(40px,5vw,90px); padding-block:clamp(48px,4.4vw,80px); border-bottom:1px solid var(--rule); }
+.art-selection h2 { align-self:end; font-size:clamp(40px,4.4vw,76px); margin-left:-.035em; letter-spacing:-.03em; }
+.art-selection h2 span { color:var(--blue); }
+.art-selection .primary { place-self:start; }
+/* Las proporciones de las cuatro obras permiten mostrarlas enteras a la misma altura. */
+.art-strip { grid-column:2; grid-row:1/3; align-self:center; display:grid; grid-template-columns:480fr 483fr 512fr 512fr; gap:clamp(10px,1.1vw,20px); }
+.art-preview { min-width:0; border-radius:8px; transition:transform .25s ease-out; }
+.art-preview img { width:100%; height:auto; border-radius:inherit; }
+.art-preview:is(:hover,:focus-visible) { transform:translateY(-5px); }
+@media (max-width:900px) {
+  .art-selection { grid-template-columns:1fr auto; gap:24px 16px; padding-block:38px; }
+  .art-selection h2 { align-self:center; }
+  .art-strip { grid-column:1/-1; grid-row:2; }
+}
+@media (max-width:580px) {
+  .art-selection { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .art-selection h2 { font-size:clamp(36px,10vw,48px); }
+  .art-strip { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .art-selection .primary { justify-self:center; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .art-preview:is(:hover,:focus-visible) { transform:none; }
+}
+
 /* Contacto */
 .contact { padding-block:clamp(76px,7.4vw,142px); display:flex; flex-direction:column; align-items:flex-start; }
 #email { font-family:var(--display); font-weight:570; display:inline-flex; align-items:center; gap:.18em; margin:.32em 0 .22em -.025em; font-size:min(7.9vw,133px); letter-spacing:-.032em; line-height:1.15; }
