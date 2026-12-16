@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pipedrau.com/</loc>
+    <image:image><image:loc>https://pipedrau.com/arte/felipe.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pipedrau.com/proyectos.html</loc>
+    <image:image><image:loc>https://pipedrau.com/proyectos/asimov/portada.webp</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/proyectos/isocero/darkroom.webp</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/proyectos/pattern/espiral.webp</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/proyectos/joinn/portada.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pipedrau.com/ilustracion/</loc>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/peces.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/ondas.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/rojo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/tenis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/flor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/trazos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/bosque.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/columpio.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/reflejo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/prado.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/patines.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/ilustracion/obras/gato.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pipedrau.com/apps/</loc>
+    <image:image><image:loc>https://pipedrau.com/arte/pattern.webp</image:loc></image:image>
+    <image:image><image:loc>https://pipedrau.com/arte/asimov.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pipedrau.com/apps/pattern-animator/</loc>
+  </url>
+</urlset>
