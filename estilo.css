@@ -122,6 +122,9 @@ details p { max-width:54ch; margin:.1em 0 1em; }
 details p:last-child { margin-bottom:1.7em; }
 .about h3,.contact h2 { color:var(--blue); }
 .bio { margin-bottom:1em; }
+.art-links { display:flex; flex-wrap:wrap; gap:16px 28px; }
+.art-links a:first-child { color:var(--blue); }
+.art-links a:hover { border-color:transparent; }
 .text-link { gap:10px; border-bottom:1px solid; padding-bottom:2px; font-size:clamp(16px,1.25vw,20px); letter-spacing:-.02em; }
 .text-link svg,.links a svg { width:1em; }
 .timeline { list-style:none; padding:0; margin-top:1.6rem; }
@@ -160,6 +163,8 @@ footer { display:flex; align-items:center; justify-content:space-between; paddin
 
 @media (max-width:1100px) {
   :root { --edge:4.2vw; }
+  #nav { gap:2vw; }
+  .links { flex-wrap:wrap; }
   .intro { min-height:0; }
   .statement { font-size:2.15vw; }
   .split { gap:6%; }
@@ -171,6 +176,7 @@ footer { display:flex; align-items:center; justify-content:space-between; paddin
   .timeline li span { order:-1; }
 }
 @media (max-width:900px) {
+  #nav { gap:0; }
   .navbar { height:74px; grid-template-columns:1fr auto auto; gap:18px; }
   .contact-link { padding:7px 15px; gap:8px; }
   #menu { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; width:44px; height:44px; margin-right:-9px; }
