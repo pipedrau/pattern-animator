@@ -54,7 +54,7 @@
   <link rel="preload" href="/fuentes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fuentes/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fuentes.css">
-  <link rel="stylesheet" href="/estilo.css?v=3">
+  <link rel="stylesheet" href="/estilo.css?v=4">
   <script defer src="/menu.js"></script>
   <script defer src="retrato.js"></script>
   <script defer src="portafolio.js"></script>
@@ -206,12 +206,21 @@
     </section>
     <section id="apps" class="banda" aria-labelledby="titulo-apps">
       <div class="frame">
-        <img src="/arte/pattern.webp" width="1478" height="906" loading="lazy" alt="">
-        <div>
-          <a class="small" href="/apps/">Ver apps <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <h2 id="titulo-apps">Pattern Animator</h2>
+        <h2 id="titulo-apps">
+          <a class="small" href="/apps/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> Ver apps <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </h2>
+        <div class="app-list">
+          <a class="app-link" href="/apps/pattern-animator/">
+            <img src="/arte/pattern.webp" width="1478" height="906" loading="lazy" alt="">
+            <h3>Pattern Animator</h3>
+            <span class="primary">Abrir app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+          </a>
+          <a class="app-link" href="https://studioasimov.com/estudio" target="_blank" rel="noopener noreferrer">
+            <img src="/arte/asimov.webp" width="1500" height="790" loading="lazy" alt="">
+            <h3>Asimov Studio</h3>
+            <span class="primary">Abrir estudio <span class="sr">en una pestaña nueva</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+          </a>
         </div>
-        <a class="primary" href="/apps/pattern-animator/">Abrir app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
       </div>
     </section>
     <section id="contacto" class="frame contact" aria-labelledby="contact-title">
