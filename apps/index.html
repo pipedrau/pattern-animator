@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9fa">
   <title>Apps — Felipe Ruiz</title>
-  <meta name="description" content="Abre Pattern Animator en el navegador. Anima formas y partículas, prueba distintas trayectorias y exporta tu composición como imagen o video.">
+  <meta name="description" content="Crea animaciones de partículas con Pattern Animator y mezcla visuales en vivo al ritmo de la música con Asimov Studio.">
   <link rel="canonical" href="https://pipedrau.com/apps/">
   <link rel="icon" href="/arte/orbita.svg" type="image/svg+xml">
   <link rel="preload" href="/fuentes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fuentes/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fuentes.css">
   <link rel="stylesheet" href="/estilo.css">
-  <link rel="stylesheet" href="/apps/apps.css">
+  <link rel="stylesheet" href="/apps/apps.css?v=2">
   <script defer src="/menu.js"></script>
 </head>
 <body>
@@ -35,19 +35,35 @@
     </div>
   </header>
   <main class="frame" id="principal">
-    <div class="app-info">
-      <h1 class="small"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> Apps</h1>
-      <h2>Pattern Animator<span>.</span></h2>
-      <p>Convierte una forma en cientos de partículas. Elige cómo se mueven, mezcla colores y guarda el resultado como imagen o video.</p>
-      <div class="actions">
-        <a class="primary" href="/apps/pattern-animator/" aria-label="Abrir Pattern Animator">Abrir app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
-        <a class="copy" href="/proyectos.html#pattern">Ver proyecto <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <h1 class="small"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> Apps</h1>
+    <article id="pattern" aria-labelledby="pattern-title">
+      <a class="preview" href="/apps/pattern-animator/" tabindex="-1" aria-label="Abrir Pattern Animator">
+        <img src="/arte/pattern.webp" width="1478" height="906" alt="Estelas de estrellas de colores en espiral creadas con Pattern Animator">
+        <span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+      </a>
+      <div class="app-info">
+        <h2 id="pattern-title">Pattern Animator<span>.</span></h2>
+        <p>Convierte una forma en cientos de partículas. Elige cómo se mueven, mezcla colores y guarda el resultado como imagen o video.</p>
+        <div class="actions">
+          <a class="primary" href="/apps/pattern-animator/" aria-label="Abrir Pattern Animator">Abrir app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="copy" href="/proyectos.html#pattern" aria-label="Ver proyecto Pattern Animator">Ver proyecto <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
       </div>
-    </div>
-    <a class="preview" href="/apps/pattern-animator/" tabindex="-1" aria-label="Abrir Pattern Animator">
-      <img src="/arte/pattern.webp" width="1478" height="906" alt="Estelas de estrellas de colores en espiral creadas con Pattern Animator">
-      <span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
-    </a>
+    </article>
+    <article id="asimov" aria-labelledby="asimov-title">
+      <a class="preview" href="https://studioasimov.com/estudio" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Abrir Asimov Studio en una pestaña nueva">
+        <img src="/arte/asimov.webp" width="1500" height="790" alt="Silueta luminosa y ondas de color en una escena de Asimov Studio">
+        <span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></span>
+      </a>
+      <div class="app-info">
+        <h2 id="asimov-title">Asimov Studio<span>.</span></h2>
+        <p>Mezcla cámaras, videos y efectos en vivo. Haz que las imágenes reaccionen al ritmo de la música y cambia de escena mientras suena.</p>
+        <div class="actions">
+          <a class="primary" href="https://studioasimov.com/estudio" target="_blank" rel="noopener noreferrer" aria-label="Abrir Asimov Studio en una pestaña nueva">Abrir estudio <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="copy" href="/proyectos.html#asimov" aria-label="Ver proyecto Asimov Studio">Ver proyecto <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </article>
   </main>
   <footer class="frame">
     <a href="/"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg> Inicio</a>
