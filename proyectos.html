@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9fa">
+  <link rel="canonical" href="https://pipedrau.com/proyectos.html">
+  <title>Proyectos seleccionados — Felipe Ruiz</title>
+  <meta name="description" content="Cinco proyectos de Felipe Ruiz. Asimov Studio, Levi’s Fit Finder, ISO CERO, Pattern Animator y Joinn.io.">
+  <link rel="icon" href="arte/orbita.svg" type="image/svg+xml">
+  <link rel="preload" href="/fuentes/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuentes/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fuentes.css">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="proyectos.css">
+  <script defer src="proyectos.js"></script>
+</head>
+<body id="inicio">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 10V3h7M21 14v7h-7M14 3h7v7M10 21H3v-7"/></symbol>
+  </svg>
+  <a href="#principal" class="skip">Saltar al contenido</a>
+  <header class="case-bar">
+    <div class="frame navbar">
+      <a class="brand" href="/" aria-label="Pipedrau, inicio"><img src="arte/orbita.svg" width="52" height="35" alt=""><span>pipedrau</span></a>
+      <nav class="jump" aria-label="Ir al proyecto">
+        <a href="#asimov" aria-current="location">Asimov</a>
+        <a href="#levis">Levi’s</a>
+        <a href="#iso">ISO CERO</a>
+        <a href="#pattern">Pattern</a>
+        <a href="#joinn">Joinn.io</a>
+      </nav>
+      <label class="mobile-jump">
+        <select aria-label="Ir al proyecto">
+          <option value="asimov">Asimov Studio</option>
+          <option value="levis">Levi’s Fit Finder</option>
+          <option value="iso">ISO CERO</option>
+          <option value="pattern">Pattern Animator</option>
+          <option value="joinn">Joinn.io</option>
+        </select>
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+      </label>
+      <a href="/#proyectos" class="contact-link"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg> Inicio</a>
+    </div>
+  </header>
+
+  <main class="frame" id="principal">
+    <h1 class="sr">Proyectos seleccionados de Felipe Ruiz</h1>
+    <article id="asimov" class="case" aria-labelledby="asimov-title">
+      <div class="case-info">
+        <p class="small"><span>01 / 05</span> Proyecto propio</p>
+        <h2 id="asimov-title">Asimov Studio</h2>
+        <p>Construí un estudio audiovisual en el navegador. Permite crear música a partir de texto y mezclar cámaras, video y efectos que reaccionan al ritmo.</p>
+        <a class="site" href="https://studioasimov.com" target="_blank" rel="noopener noreferrer">studioasimov.com <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <figure class="gallery" aria-label="Capturas de Asimov Studio">
+        <div class="stage">
+          <img src="/proyectos/asimov/portada.webp" alt="Prueba de sonido con seis escenas" fetchpriority="high">
+          <img src="/proyectos/asimov/editor.webp" alt="Editor de escenas y línea de tiempo" loading="lazy" hidden>
+          <img src="/proyectos/asimov/microfono.webp" alt="Monitor de efectos que responden al micrófono" loading="lazy" hidden>
+        </div>
+      </figure>
+    </article>
+
+    <article id="levis" class="case" aria-labelledby="levis-title">
+      <div class="case-info">
+        <p class="small"><span>02 / 05</span> Diseño y desarrollo · 2026</p>
+        <h2 id="levis-title">Levi’s Fit Finder</h2>
+        <p>Diseñé y desarrollé un cuestionario para pantallas táctiles en tienda. Recomienda uno de los 22 cortes de Levi’s y permite al equipo cambiar la campaña desde un panel.</p>
+        <a class="site" href="https://levis-fit-finder.vercel.app" target="_blank" rel="noopener noreferrer">levis-fit-finder.vercel.app <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <figure class="gallery" aria-label="Videos de Levi’s Fit Finder">
+        <div class="stage">
+          <video src="/proyectos/levis/portada.mp4" poster="/proyectos/levis/portada.webp" aria-label="Pantalla de inicio en tienda" muted playsinline loop controls preload="none"></video>
+          <video src="/proyectos/levis/quiz.mp4" poster="/proyectos/levis/quiz.webp" aria-label="De las preferencias al resultado 505 Regular" muted playsinline loop controls preload="none" hidden></video>
+          <video src="/proyectos/levis/catalogo.mp4" poster="/proyectos/levis/catalogo.webp" aria-label="Catálogo de cortes y filtros" muted playsinline loop controls preload="none" hidden></video>
+        </div>
+      </figure>
+    </article>
+
+    <article id="iso" class="case" aria-labelledby="iso-title">
+      <div class="case-info">
+        <p class="small"><span>03 / 05</span> Freelance · Chile</p>
+        <h2 id="iso-title">ISO CERO</h2>
+        <p>Diseñé y desarrollé la web y el sistema de administración de este espacio cultural en Santiago de Chile. El sitio reúne el laboratorio fotográfico, la galería, el café y las membresías.</p>
+        <a class="site" href="https://isocero.cl" target="_blank" rel="noopener noreferrer">isocero.cl <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <figure class="gallery" aria-label="Video y capturas de ISO CERO">
+        <div class="stage">
+          <video src="/proyectos/isocero/portada.mp4" poster="/proyectos/isocero/portada-video.webp" aria-label="Portada en movimiento" muted playsinline loop controls preload="none"></video>
+          <img src="/proyectos/isocero/darkroom.webp" alt="Laboratorio de fotografía analógica" loading="lazy" hidden>
+          <img src="/proyectos/isocero/cafe.webp" alt="El café de ISO CERO" loading="lazy" hidden>
+          <img src="/proyectos/isocero/membresias.webp" alt="Planes de membresía" loading="lazy" hidden>
+        </div>
+      </figure>
+    </article>
+
+    <article id="pattern" class="case" aria-labelledby="pattern-title">
+      <div class="case-info">
+        <p class="small"><span>04 / 05</span> Proyecto propio · p5.js</p>
+        <h2 id="pattern-title">Pattern Animator</h2>
+        <p>Creé una herramienta para animar formas SVG como partículas. Cada diseñador puede ajustar el color y el movimiento de sus patrones y exportar imágenes o videos.</p>
+        <a class="site" href="/apps/pattern-animator/">Abrir Pattern Animator <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <figure class="gallery" aria-label="Capturas de Pattern Animator">
+        <div class="stage">
+          <img src="/proyectos/pattern/espiral.webp" alt="Estrellas en movimiento circular" loading="lazy">
+          <img src="/proyectos/pattern/triangulos.webp" alt="Triángulos en una onda senoidal" loading="lazy" hidden>
+          <img src="/proyectos/pattern/estela.webp" alt="Estelas azules sobre fondo negro" loading="lazy" hidden>
+        </div>
+      </figure>
+    </article>
+
+    <article id="joinn" class="case" aria-labelledby="joinn-title">
+      <div class="case-info">
+        <p class="small"><span>05 / 05</span> Freelance · Desarrollo web</p>
+        <h2 id="joinn-title">Joinn.io</h2>
+        <p>Diseñé y desarrollé el sitio con React, Vite y Tailwind CSS. Sincronicé una animación SVG con el desplazamiento de la página para que cada visitante pudiera controlar el ritmo.</p>
+        <a class="site" href="https://joinn.io" target="_blank" rel="noopener noreferrer">joinn.io <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <figure class="gallery" aria-label="Capturas de Joinn.io">
+        <div class="stage">
+          <img src="/proyectos/joinn/portada.webp" alt="Portada de Joinn.io" loading="lazy">
+          <img src="/proyectos/joinn/producto.webp" alt="Vista del producto y sus funciones" loading="lazy" hidden>
+        </div>
+      </figure>
+    </article>
+  </main>
+  <footer class="frame">
+    <a href="/#proyectos"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg> Volver al inicio</a>
+    <a href="/#interplay">En Interplay <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <template id="gallery-controls">
+    <button class="expand round" aria-label="Ampliar captura"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+    <div class="media-bar">
+      <div class="thumbs" role="group" aria-label="Elegir una vista"></div>
+      <div class="paging">
+        <button class="round prev" aria-label="Vista anterior"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span class="counter" aria-hidden="true"></span>
+        <button class="round next" aria-label="Vista siguiente"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+    <figcaption class="sr" aria-live="polite" aria-atomic="true"></figcaption>
+  </template>
+  <dialog id="zoom" aria-label="Captura ampliada">
+    <button class="round" aria-label="Cerrar ampliación" autofocus><svg class="icon"><use href="#close"/></svg></button>
+    <img alt="">
+  </dialog>
+</body>
+</html>

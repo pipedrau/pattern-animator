@@ -1,0 +1,27 @@
+body { min-height:100svh; display:grid; grid-template-rows:auto 1fr auto; }
+nav [aria-current],.app-info h1,.app-info h2 span,footer a:last-child { color:var(--blue); }
+main { display:grid; grid-template-columns:minmax(0,38fr) minmax(0,55fr); gap:7%; align-items:center; padding-block:clamp(54px,6vw,92px); }
+.app-info h1 { display:flex; align-items:center; gap:.65em; font-size:clamp(.8rem,.98vw,1rem); }
+.app-info h1 .icon { width:1.45em; height:1.45em; }
+.app-info h2 { font-size:min(7.2vw,120px); line-height:.94; font-weight:615; letter-spacing:-.036em; margin:.27em 0 .29em -.04em; font-variation-settings:"opsz" 96; text-wrap:balance; }
+.app-info p { font-size:clamp(18px,1.5vw,25px); line-height:1.55; letter-spacing:-.017em; max-width:36ch; text-wrap:pretty; font-weight:470; }
+.preview { position:relative; display:grid; place-items:center; background:#000; overflow:hidden; border-radius:12px; }
+.preview img { width:100%; height:auto; aspect-ratio:1.25; object-fit:cover; transition:transform .5s ease-out; }
+.preview span { position:absolute; display:grid; place-items:center; border-radius:50%; width:clamp(55px,5.2vw,90px); aspect-ratio:1; background:white; color:var(--ink); transition:color .25s,background .25s; }
+.preview .icon { width:52%; height:52%; stroke-width:1.5; }
+.preview:hover span,main:has(.primary:is(:hover,:focus-visible)) .preview span { background:var(--blue); color:white; }
+.preview:hover img,main:has(.primary:is(:hover,:focus-visible)) .preview img { transform:scale(1.045); }
+@media (max-width:900px) {
+  main { grid-template-columns:44fr 52fr; gap:4%; }
+  .app-info h2 { font-size:8vw; }
+  .app-info p { font-size:17px; }
+  .actions { gap:16px; }
+  .preview img { aspect-ratio:.95; }
+}
+@media (max-width:730px) {
+  main { grid-template-columns:1fr; align-content:center; gap:36px; padding-block:38px; }
+  .app-info h2 { font-size:min(15.3vw,86px); max-width:9ch; }
+  .app-info p { max-width:46ch; }
+  .actions { gap:clamp(12px,5vw,26px); }
+  .preview img { aspect-ratio:1.53; }
+}

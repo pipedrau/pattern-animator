@@ -1,0 +1,17 @@
+/* Subconjuntos latinos variables de Google Fonts. Licencias en fuentes/OFL-*.txt. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/fuentes/bricolage-grotesque-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("/fuentes/manrope-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  --display: "Bricolage Grotesque", Arial, sans-serif;
+  --text: "Manrope", Arial, sans-serif;
+}
